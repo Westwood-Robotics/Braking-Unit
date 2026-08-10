@@ -5,4 +5,5 @@ This repository contains the STEP model for reference, modification, and custom 
 - `Enclosure.stp` — 2 parts: Top&Bottom, unit: mm
 ## License
 Copyright (C) 2026 Westwood Robotics
-Licensed under the GNU General Public License v3.0. See LICENSE.
+Licensed under the GNU General Public 
+License v3.0. See LICENSE.
